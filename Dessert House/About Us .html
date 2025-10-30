@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+    
+/* Basic Reset and Variables */
+:root {
+    --primary-color: #A93256; /* A deep pink/maroon for highlights */
+    --secondary-color: #EC7063; /* A lighter red/coral */
+    --text-color: #333;
+    --light-bg: #fdf2f8; /* Very light pink/off-white background */
+    --max-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* General font */
+    color: var(--text-color);
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+/* --- Header & Navigation --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    margin-left: 20px;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.header-actions a {
+    text-decoration: none;
+    color: var(--text-color);
+    margin-left: 15px;
+}
+
+/* --- Main Content Layout --- */
+main {
+    padding: 20px 5%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+/* --- About Us Section --- */
+.about-us {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.2em;
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+}
+
+.intro-text {
+    width: 60%;
+    margin: 0 auto 40px;
+}
+
+.commitment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+    align-items: start;
+    text-align: left;
+}
+
+.central-image {
+    text-align: center;
+}
+
+.dessert-house-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.item-title {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.story-text {
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #f0f0f0;
+    margin: 40px 0;
+}
+
+/* --- Our Belief Section --- */
+.our-belief {
+    display: flex;
+    align-items: center;
+    background-color: var(--light-bg);
+    padding: 40px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.belief-content {
+    flex: 2;
+    padding-right: 40px;
+}
+
+.belief-image {
+    flex: 1;
+    text-align: right;
+}
+
+.dessert-cups-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.tagline-pink {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.belief-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.swiggy-award-banner {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 40px;
+}
+
+/* --- Stats Bar --- */
+.stats-bar {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 0;
+    /* This section appears on a darker pink/maroon background in the original image */
+    background-color: #f7e0e7; 
+}
+
+.stat-box {
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #f5f5f5;
+    padding: 40px 5%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.footer-links, .footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a, .footer-contact p {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 0.9em;
+}
+
+.social-icons a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+</style>
+    <header class="main-header">
+        <div class="logo">The Dessert House</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Desserts</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#">🔍</a>
+            <a href="#">👤 Log in / Sign Up</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-us">
+            <div class="section-title">About Us</div>
+            <div class="tagline">Food of The Gods, Freshly Baked!</div>
+            <p class="intro-text">Since 2024, we've been dedicated to providing the highest quality treats, traditionally made and presented with care.</p>
+
+            <div class="commitment-grid">
+                <div class="grid-item">
+                    <h3 class="item-title">AUTHENTIC RECIPES</h3>
+                    <p>Our products are based on traditional, time-honored recipes using fresh ingredients.</p>
+                </div>
+                <div class="grid-item central-image">
+                    <img src="CAKE F2 - Copy - Copy (2).jpg" alt="Illustration of a dessert house" class="dessert-house-img">
+                </div>
+                <div class="grid-item">
+                    <h3 class="item-title">COMMITTED TO QUALITY</h3>
+                    <p>From our ingredients to our kitchen operations and guest services, we always prioritize quality.</p>
+                </div>
+
+                <div class="grid-item">
+                    <h3 class="item-title">BAKED WITH LOVE</h3>
+                    <p>Our passion for baking is poured into every recipe, from delectable on a plate everyday.</p>
+                </div>
+                <div class="grid-item empty-space"></div>
+                <div class="grid-item">
+                    <h3 class="item-title">HONESTLY PRICED</h3>
+                    <p>We constantly strive to offer the best products at the right prices.</p>
+                </div>
+            </div>
+
+            <p class="story-text">
+                "The dessert house" would be a dedicated establishment for sweet foods and indulge in range of products that include cakes, pastries, tarts, desserts, confections, and other sweet treats.
+            </p>
+            <p class="story-text">
+                From our humble beginnings in 2024, when the first The Dessert House pastry store opened its doors as a limited-size unit based on Paris patisseries. Our mission is to spread happiness by serving smiles on a plate, and this journey continues as we open The dessert house patisseries across the country.
+            </p>
+        </section>
+        
+        <hr>
+
+        <section class="our-belief">
+            <div class="belief-content">
+                <p class="tagline-pink">We as a brand believe in the power of wishes.</p>
+                <h3 class="belief-heading">Remember the days when you believed anything was possible?</h3>
+                <p>What were you like? What were you wish in reach? We want to bring that sense of wonder back to your life.</p>
+                <p>With every cake we create, we aim to spark joy and remind you that dreams do come true.</p>
+
+                <p>As the heart of our journey is constant innovation. Our in-house R & D center helps us keep pace with modern demands, while staying true to traditional recipes that delight with every bite.</p>
+
+                <p>This commitment to creativity and quality has not only won hearts but also earned us the *Swiggy Award for Best Dessert Brand*. The Swiggy Award for Best Dessert Brand is a milestone that recently affirms our mission.</p>
+            </div>
+            <div class="belief-image">
+                <img src="WhatsApp Image 2025-10-27 at 11.06.09 PM (1).jpeg" alt="Dessert cups with strawberries" class="dessert-cups-img">
+            </div>
+        </section>
+
+        <div class="swiggy-award-banner">
+            Swiggy Award for Best Dessert Brand
+        </div>
+        
+        <section class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-box" style="background-color: #A93256;">Founded in 2024</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-box" style="background-color: #EC7063;">10 Cities</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-box" style="background-color: #6C3483;">20+ Unique Desserts</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-logo">The Dessert House</div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Desserts</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Quick Links</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Refund Policy</a>
+            </div>
+            <div class="footer-contact">
+                <p>☎️ +91 987 654 3210</p>
+                <p>📧 Contact@thedesserthouse.in</p>
+                <div class="social-icons">
+                    
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>©2025 The Dessert House. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+       
+
+document.addEventListener('DOMContentLoaded', () => {
+    
+    document.body.classList.add('page-loaded');
+
+    
+    const navLinks = document.querySelectorAll('.main-nav a');
+    navLinks.forEach(link => {
+        
+    });
+
+    console.log("The Dessert House: Page Loaded. Ready for deliciousness!");
+});
+    </script>
+</body>
+</html>
